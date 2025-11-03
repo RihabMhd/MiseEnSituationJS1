@@ -37,7 +37,7 @@ function filterItemsBySize(maxSize) {
   // })
   
   items.filter((item)=>{
-    if(item.length===maxSize){
+    if(item.textContent.length===maxSize){
       item.style.display="block";
     }else{
       item.style.display="none";
